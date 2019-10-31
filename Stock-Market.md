@@ -1,14 +1,22 @@
 https://www.datacamp.com/courses/importing-managing-financial-data-in-python?utm_source=fb_paid&utm_medium=cpc&utm_campaign=dc_page_visitors&fbclid=IwAR23qlTbgqEZTWp29dKyPrLSxKqwt6gamxSt9_coRUaMFGIh67RHFy_36ko
 https://pypi.org/project/QuantStats/
 https://byteacademy.co/blog/time-series-python
+https://www.quantstart.com/articles/Quantitative-Finance-Reading-List
+
+https://blog.quantinsti.com/portfolio-analysis-performance-measurement-evaluation/
 
 https://www.bankrate.com/investing/best-index-funds/
 https://www.bankrate.com/investing/best-online-brokers-for-mutual-funds/
 https://www.bankrate.com/investing/mutual-fund-vs-etf-which-is-better/
 
+https://iextrading.com/apps/stocks/
+https://financialmodelingprep.com/financial-summary/RMCF
 https://simfin.com/data/find/companies
+https://data-planet.libguides.com/c.php?g=398853&p=2710345
 ftp://ftp.nasdaqtrader.com/symboldirectory/
 http://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs
+
+https://www.datacamp.com/projects/611?utm_sazource=fb_paid&utm_medium=cpc&utm_campaign=fb_ppa&utm_id=59dd10bb839578444a0ab9a3&fbclid=IwAR04_nNjE1vOKEO2zEHg1OKTb5OfS24O1B8R4fw3pCWIyi2D6uXkwxCXDD4
 
 https://economics.harvard.edu/files/economics/files/ms28533.pdf
 https://www.bloomberg.com/news/articles/2019-08-05/yield-curve-blares-loudest-u-s-recession-warning-since-2007
