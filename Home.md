@@ -4,3 +4,5 @@ Nonprofit Explorer
 Research Tax-Exempt Organizations
 
 https://projects.propublica.org/nonprofits/full_text_search
+
+https://github.com/azer/notebook/blob/master/linux/useful-commands.md
