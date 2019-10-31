@@ -1,3 +1,4 @@
+https://www.octavian.ai/machine-learning-on-graphs-course
 https://blog.acolyer.org/2019/06/28/machine-learning-systems-are-stuck-in-a-rut/
 
 How might we break out of the rut?
