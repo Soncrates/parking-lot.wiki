@@ -8,3 +8,6 @@ https://projects.propublica.org/nonprofits/full_text_search
 https://github.com/azer/notebook/blob/master/linux/useful-commands.md
 
 https://alitu.com/?utm_source=blog&utm_medium=in-content-link&utm_campaign=how-to-start-a-podcast
+
+Green Investment
+https://www.adaptnetwork.com/tech/first-fully-rechargeable-carbon-dioxide-battery/
