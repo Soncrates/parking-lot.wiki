@@ -1,3 +1,7 @@
+https://github.com/awesome-selfhosted/awesome-selfhosted
+https://github.com/TrillCyborg/fullstack/tree/master/client
+
+
 https://www.defmacro.org/2019/03/26/startup-checklist.html
 
 defmacro
