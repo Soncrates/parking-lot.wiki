@@ -30,3 +30,10 @@
 # specific info
 * https://advisors.vanguard.com/investments/products/vtsmx/vanguard-total-stock-market-index-fund-investor-shares
 * https://medium.com/numerai/achieving-meta-model-supremacy-at-numerai-9ca3abeef98a
+* https://finance.yahoo.com/news/top-10-hedge-funds-u-220042400.html
+* https://en.wikipedia.org/wiki/Renaissance_Technologies
+* [Renaissance Investments](http://www.renaissanceinvestments.ca/en/products/869.asp)
+* [medallion](https://www.bloomberg.com/news/articles/2019-03-07/jim-simons-reveals-clues-to-medallion-fund-s-long-unrivaled-run)
+* https://metacortex.me/
+* https://projectpiglet.com/
+* https://austingwalters.com/backtesting-our-100-yoy-profit-generating-strategy/
