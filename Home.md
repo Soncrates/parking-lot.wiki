@@ -9,4 +9,4 @@
 * https://www.adaptnetwork.com/tech/first-fully-rechargeable-carbon-dioxide-battery/
 * [Molten Salt 24 hour](https://insideclimatenews.org/news/16012018/csp-concentrated-solar-molten-salt-storage-24-hour-renewable-energy-crescent-dunes-nevada)
 * https://www.self.com/gallery/vegetarian-mushroom-recipes
-* 
+* [INvest in offfshore wind](https://www.utilitydive.com/news/offshore-wind-will-be-a-1t-industry-by-2040-but-our-oceans-and-economy-ne/567157/)
