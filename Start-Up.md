@@ -9,11 +9,12 @@
 `
 > I’ve been tinkering with different startup ideas and needed a good checklist to think through them. There are great templates for this already: The YC application, Amazon’s internal press release, and Sequoia’s Writing a Business Plan. I found myself mixing and tweaking these templates because they don’t exactly match my model of the world, so I wrote up my own list.
 
-I use this list both to develop ideas and filter them. If you adopt it, be careful about using it as a filter. Remember that in the early stages, good ideas are very easy to kill.
+> I use this list both to develop ideas and filter them. If you adopt it, be careful about using it as a filter. Remember that in the early stages, good ideas are very easy to kill.
 
-Product
-Who are the users? 
+## Product
+### Who are the users? 
 <= 70 chars 
+
 Don Valentine: “Who cares?”
 What is the essence of their dissatisfaction? If they read this answer, would they say “thanks, I wish I’d thought of putting it that way”? 
 <= 240 chars 
@@ -34,25 +35,25 @@ See also: The Rise of Worse is Better, Worse is worse
 Growth
 Fill in the bottom-up market size equation: NUM_USERS * ACV = MARKET_SIZE. Are your numbers credible? Find a good reference class if you’re building something completely new. 
 See also: Shut up and multiply
-Which subset of your target customers are so constrained by the status quo, they’ll welcome a buggy product? 
+### Which subset of your target customers are so constrained by the status quo, they’ll welcome a buggy product? 
 <= 140 chars
 List your first ten customers. 
 <= 240 chars 
 See also: Do Things that Don’t Scale
-Which playbook will you use to get customers after the first ten? 
+### Which playbook will you use to get customers after the first ten? 
 <= 240 chars 
 See also: Five ways to build a $100 million business
-What would need to be true in 18 months for you to get essentially unlimited cheap capital? How will you achieve that? 
+### What would need to be true in 18 months for you to get essentially unlimited cheap capital? How will you achieve that? 
 <= 240 chars 
 See also: Fast
-Strategy
-Why now? What’s true about the world that nobody else figured out yet? 
+## Strategy
+### Why now? What’s true about the world that nobody else figured out yet? 
 <= 240 chars
-What is the most ambitious achievable milestone for your company within a 25 year time horizon? 
+### What is the most ambitious achievable milestone for your company within a 25 year time horizon? 
 <= 70 chars
-Is your product a credible advance toward this milestone? 
+### Is your product a credible advance toward this milestone? 
 Yes/no
-What’s the next credible advance toward this milestone? The one after that? The one after that? 
+### What’s the next credible advance toward this milestone? The one after that? The one after that? 
 <= 240 chars 
 See also: Tesla master plan, iPhone runs OSX
 How will you build a moat? 
@@ -67,7 +68,7 @@ Yes/no
 Imagine yourself standing in front of your team, investors, family, and friends. You’ve failed, and they’re waiting for you to speak. What will you say? Are you willing to work on this problem given that failure is the default? 
 <= 480 chars 
 See also: Your intervention won’t work
-Bonus
+## Bonus
 What’s your company’s stock ticker symbol? 
 @sama: “it’s easy/fun to say every new startup you hear about is bad. you will usually be right. you will never be successful.”
 
