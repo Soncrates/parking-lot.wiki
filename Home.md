@@ -14,3 +14,4 @@
 ## Tech
 * [What do you get when you combine the strongest materials from the plant world with the most elastic ones from the insect kingdom? Super-performing materials that might transform ... everything. ](https://www.ted.com/talks/oded_shoseyov_how_we_re_harnessing_nature_s_hidden_superpowers?language=en#t-146338)
 * [the future of large-scale batteries that store renewable energy, if you want to make something dirt cheap make it out of dirt](https://www.ted.com/talks/donald_sadoway_the_missing_link_to_renewable_energy)
+* [We can make essential amino acids from carbon dioxide using these microbes.] (https://www.ted.com/talks/lisa_dyson_a_forgotten_space_age_technology_could_change_how_we_grow_food/transcript)
